@@ -157,3 +157,4 @@ All 4:5, 1600x2000. Pruthav's two FSUK photos were skipped: one is a car park, t
 - 2026-11-29: Nihal removed `silverstone-09.jpg` (F1 show car). `silverstone-pitlane-crew-wide.jpg` is a 1.65:1 crop of the full `D3/IMG_5722.HEIC` frame, shown as a double-width tile so both people and the whole car are visible. Gallery: 10 photos.
 - 2026-11-29: added `silverstone-12.jpg` (IMG_5744.HEIC, bottom-anchored 4:5 crop): team members with TU26 at garage 30. Gallery: 11 photos, grid full on desktop.
 - 2026-11-29: added `archive-38…40.jpg` (Formula Imperial 2025, from Nihal: FI_DAY3_714 team group, FI_DAY1_45 Design and Innovation Bay, FI_DAY0_1 car in paddock), square 1080 crops, at the end of the archive.
+- 2026-11-29: added `archive-41.jpg` (IG media/other/17870317828551785, 2019 chassis welding in the workshop) and `archive-42.jpg` (IG posts/201908/18063228853141358, 2019 team with the car), white borders trimmed, to fill the last row (35 photos).
