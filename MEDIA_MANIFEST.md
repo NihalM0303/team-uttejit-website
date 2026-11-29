@@ -154,3 +154,4 @@ All 4:5, 1600x2000. Pruthav's two FSUK photos were skipped: one is a car park, t
 
 ## More FSUK 2026 photos (2026-11-29, from Nihal)
 - `assets/silverstone-09.jpg` (IMG_5667.HEIC): TU26 beside an F1 show car. `silverstone-10.jpg` (IMG_5695.HEIC): team with TU26 by garage 31. `silverstone-11.jpg` (IMG_20260718_212114066_HDR.jpg): TU26 in the team garage. Resized to 1600 px, JPEG. On the Car page "At Silverstone" gallery (11 photos).
+- 2026-11-29: Nihal removed `silverstone-09.jpg` (F1 show car). `silverstone-pitlane-crew-wide.jpg` is a 1.65:1 crop of the full `D3/IMG_5722.HEIC` frame, shown as a double-width tile so both people and the whole car are visible. Gallery: 10 photos.
