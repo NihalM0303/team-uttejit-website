@@ -151,3 +151,6 @@ All 4:5, 1600x2000. Pruthav's two FSUK photos were skipped: one is a car park, t
 - Vector-traced from the team's sponsor graphic / sponsor site images: `assets/sponsors/ansys.svg`, `frk.svg`, `global.svg`, `recom.svg`, `pankaj.svg`; `realis.svg` uses the official path.
 - Still raster crops (no clean source found): Anitha Enterprises, Millcraft, MiCo Gearbox Works.
 - Team logo: `assets/logo-white.svg`, `assets/logo-color.svg` (traced).
+
+## More FSUK 2026 photos (2026-11-29, from Nihal)
+- `assets/silverstone-09.jpg` (IMG_5667.HEIC): TU26 beside an F1 show car. `silverstone-10.jpg` (IMG_5695.HEIC): team with TU26 by garage 31. `silverstone-11.jpg` (IMG_20260718_212114066_HDR.jpg): TU26 in the team garage. Resized to 1600 px, JPEG. On the Car page "At Silverstone" gallery (11 photos).
